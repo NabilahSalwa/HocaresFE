@@ -17,7 +17,7 @@ Sebelum memulai, pastikan Anda telah menginstal:
 1. Buka terminal atau command prompt.
 2. Clone repositori frontend Hocares dengan perintah berikut:
 ```
-git clone https://github.com/alvansoleh/HocaresFE.git
+git clone https://github.com/NabilahSalwa/HocaresFE.git
 ```
 3. Masuk ke direktori proyek:
 ```
